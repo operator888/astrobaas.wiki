@@ -1,5 +1,3 @@
-# Webhooks
-
 How AstroBaaS tells other systems that something changed: which events it
 sends, how deliveries are signed and retried, how to verify them, and how to
 use them to rebuild a static site. This page is for developers writing a

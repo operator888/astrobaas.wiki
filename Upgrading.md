@@ -1,5 +1,3 @@
-# Upgrading
-
 How to move an AstroBaaS install, or a project that uses the `astrobaas` npm package, to a newer version: the upgrade procedure, how schema migrations behave, what the project does and does not promise about stability, how the `alpha` npm tag works, and how to read the changelog and upgrade notes. It is for operators and for plugin, theme and SDK authors.
 
 AstroBaaS is pre-1.0 and pre-alpha. Expect behaviour changes between releases, and read the notes before every upgrade.

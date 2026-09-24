@@ -1,5 +1,3 @@
-# Plugins
-
 How to extend AstroBaaS with plugins: the code and declarative tiers, hooks, API routes, admin screens, storage, content types, dependencies, external packages and payment providers. Written for developers building plugins and for operators who install them.
 
 ## Two tiers, one registry

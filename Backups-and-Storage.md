@@ -1,5 +1,3 @@
-# Backups and storage
-
 Where AstroBaaS keeps its data, how to choose a storage driver, and how to back up, restore and recover. It is for operators running an install in production.
 
 The references are [STORAGE.md](https://github.com/operator888/astrobaas/blob/main/STORAGE.md) and the backup section of [deploy/README.md](https://github.com/operator888/astrobaas/blob/main/deploy/README.md#backups-that-live-somewhere-else).

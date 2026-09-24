@@ -1,5 +1,3 @@
-# Security
-
 AstroBaaS's security model: how to report a vulnerability, what the threat model covers, and the controls that ship (CSP, CSRF, CORS, rate limits, two-factor sign-in, API key scopes, SSRF and SVG guards, private uploads, the audit log and GDPR requests). It ends with a hardening checklist for operators putting an install on the internet.
 
 AstroBaaS is **pre-alpha**. It has had an adversarial self-review with regression tests, but no independent audit, pentest or bug bounty. Read [SECURITY.md](https://github.com/operator888/astrobaas/blob/main/SECURITY.md) before you expose an install.

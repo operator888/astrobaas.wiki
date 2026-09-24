@@ -1,5 +1,3 @@
-# Content and media
-
 How writing and publishing work in AstroBaaS. This page covers posts and pages, the editor, categories and taxonomies, the media library, SEO fields, redirects, comments, legal pages and search. It is for editors and operators, and for developers who want to know what the content model stores.
 
 ## Posts and pages

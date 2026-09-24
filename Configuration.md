@@ -1,5 +1,3 @@
-# Configuration
-
 A reference for every environment variable AstroBaaS reads, grouped by area, plus the few admin settings that change how the install behaves. It is for operators setting up or tuning an install; if you are installing for the first time, start with [Installation](Installation).
 
 The annotated source of truth is [.env.example](https://github.com/operator888/astrobaas/blob/main/.env.example). This page also lists a number of variables the code reads that `.env.example` does not mention.

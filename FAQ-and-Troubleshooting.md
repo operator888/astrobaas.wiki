@@ -1,5 +1,3 @@
-# FAQ and troubleshooting
-
 Short answers to common questions about what AstroBaaS is and is not, followed by fixes for the problems operators hit most often. It is for anyone evaluating, installing or running an install.
 
 For anything not covered here, `GET /api/health/deep` is the first place to look. It names most misconfigurations (mail, CORS, site address, backups, payment return URLs) as warnings. It is open to a signed-in admin, or to a caller holding `HEALTH_TOKEN`.

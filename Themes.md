@@ -1,5 +1,3 @@
-# Themes
-
 How the public site's look and markup are controlled in AstroBaaS: the three ways to ship a theme, design tokens, template slots, child themes, the customizer, and the Content Security Policy rules theme authors must follow. Written for developers and designers building or adapting a theme; operators who only want to switch or recolour a theme can skip to [The customizer](#the-customizer).
 
 ## The extensibility model

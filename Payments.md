@@ -1,5 +1,3 @@
-# Payments
-
 How AstroBaaS takes online payments: the built-in providers, how to switch them on, how provider webhooks are checked, where buyers are sent back to, refunds, and how to add a provider from a plugin. It is for operators setting up a shop and developers writing a gateway.
 
 The full reference is [PAYMENTS.md](https://github.com/operator888/astrobaas/blob/main/PAYMENTS.md). Payments assume the shop is switched on; see [Commerce](Commerce).

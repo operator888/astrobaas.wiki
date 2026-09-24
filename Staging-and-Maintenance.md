@@ -1,5 +1,3 @@
-# Staging and maintenance
-
 How to run a safe staging copy of a production site, and how to take the public site offline cleanly: the in-app maintenance mode, the static page your reverse proxy serves during a redeploy, and a deploy order with no visible downtime. It is for operators; it assumes the layout described in [Deployment](Deployment).
 
 In depth: [docs/STAGING.md](https://github.com/operator888/astrobaas/blob/main/docs/STAGING.md) and [MAINTENANCE.md](https://github.com/operator888/astrobaas/blob/main/MAINTENANCE.md).

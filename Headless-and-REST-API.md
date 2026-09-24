@@ -1,5 +1,3 @@
-# Headless and REST API
-
 How to use AstroBaaS as a backend for a frontend you build yourself: how
 callers authenticate, what the JSON API looks like, which endpoints exist, and
 how a browser on another origin can submit public forms. It is written for

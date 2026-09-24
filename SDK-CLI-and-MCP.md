@@ -1,5 +1,3 @@
-# SDK, CLI and MCP
-
 The tools that talk to an AstroBaaS install from the outside: the `astrobaas`
 npm package (a typed client, the core types and the CLI) and the
 `astrobaas-mcp` server that lets an AI agent work with your content. This page

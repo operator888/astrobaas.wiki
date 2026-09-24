@@ -1,5 +1,3 @@
-# Admin tour
-
 A walk through the AstroBaaS admin at `/admin`, screen by screen, in the order the sidebar shows them. It is for operators and editors who want to know what each screen is for and which roles can reach it.
 
 The sidebar is defined as data in [`src/lib/admin-nav.ts`](https://github.com/operator888/astrobaas/blob/main/src/lib/admin-nav.ts), and who may open each screen is decided in one place, [`src/lib/admin-access.ts`](https://github.com/operator888/astrobaas/blob/main/src/lib/admin-access.ts). The middleware, the sidebar and the command palette all ask the same function, so a link is never shown to someone who would be refused when they click it.

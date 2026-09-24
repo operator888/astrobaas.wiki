@@ -1,5 +1,3 @@
-# Internationalisation
-
 How to run AstroBaaS in more than one language. This page covers locale configuration, localised URLs, how content and the catalogue are translated, the Translations screen, right-to-left languages, the admin interface language and `hreflang`. It is for operators setting up a multilingual site and for developers building a multilingual front end.
 
 ## Turning it on

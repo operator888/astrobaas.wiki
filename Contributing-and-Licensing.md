@@ -1,5 +1,3 @@
-# Contributing and licensing
-
 How to contribute code to AstroBaaS: running the project and its tests, opening a pull request, the Contributor License Agreement and the code of conduct. It also summarises the licence, what it allows, and how the separately sold vertical modules relate to the open-source core. It is for contributors and anyone deciding whether they can use AstroBaaS.
 
 The source documents are [CONTRIBUTING.md](https://github.com/operator888/astrobaas/blob/main/CONTRIBUTING.md), [CLA.md](https://github.com/operator888/astrobaas/blob/main/CLA.md), [CODE_OF_CONDUCT.md](https://github.com/operator888/astrobaas/blob/main/CODE_OF_CONDUCT.md), [LICENSING.md](https://github.com/operator888/astrobaas/blob/main/LICENSING.md) and [STABILITY.md](https://github.com/operator888/astrobaas/blob/main/STABILITY.md).

@@ -1,5 +1,3 @@
-# Architecture
-
 How AstroBaaS is put together: the single Node process, the path a request
 takes through the middleware, the storage drivers, media handling, background
 work, extensions, health checks and shutdown. It is for operators who want to

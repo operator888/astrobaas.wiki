@@ -1,5 +1,3 @@
-# Installation
-
 How to get AstroBaaS running: on your own machine for development, and as a production build you start yourself. It is for anyone installing the CMS for the first time; for putting it on a server behind a reverse proxy, continue with [Deployment](Deployment).
 
 AstroBaaS is pre-alpha (version 0.1.3). Read [Security](Security) before exposing an install to the internet.

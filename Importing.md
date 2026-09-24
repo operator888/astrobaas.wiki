@@ -1,5 +1,3 @@
-# Importing
-
 How to bring existing content into AstroBaaS, and how to get your own content out again. This page covers the WordPress importer (in the admin and on the command line), the WooCommerce importer, the Markdown importer, and CSV/JSON export and import of collections. It is for operators moving a site onto AstroBaaS.
 
 | Source | Tool | Where |

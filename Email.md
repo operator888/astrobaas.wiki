@@ -1,5 +1,3 @@
-# Email
-
 How AstroBaaS sends email: choosing a transport, the environment variables, Reply-To, form and order notifications, editing the wording, newsletters, and testing mail after a deploy. It is for operators setting up or debugging a mail channel.
 
 Every message AstroBaaS sends goes through one transport configured from the environment. That covers password resets, magic links, contact-form notifications, order confirmations and newsletter batches. Moving to another mail server means editing `.env` and restarting; no code changes. The operator reference is [docs/EMAIL.md](https://github.com/operator888/astrobaas/blob/main/docs/EMAIL.md).

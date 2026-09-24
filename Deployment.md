@@ -1,5 +1,3 @@
-# Deployment
-
 How to run AstroBaaS in production on a Linux server you control, using the reference files shipped in the repository: `deploy.sh`, `deploy/remote-activate.sh`, a systemd unit, nginx or Caddy configs, and fail2ban examples. It also covers Docker, health endpoints, TLS and rollback. It is for operators; read [Installation](Installation) and [Configuration](Configuration) first.
 
 The reference configs are documentation, not automation: copy them, replace the hostnames and paths, and read the comments. They are versioned with the code, and `tests/deploy-artifacts.test.mjs` checks them in CI. The complete guide is [deploy/README.md](https://github.com/operator888/astrobaas/blob/main/deploy/README.md).

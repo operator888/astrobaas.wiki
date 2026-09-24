@@ -1,5 +1,3 @@
-# Commerce
-
 How the built-in shop works: switching it on, products and variants, pricing, tax, shipping, coupons, checkout, orders and receipts. It is for operators opening a shop and for developers building a storefront against the API.
 
 Commerce is part of the GPL core, not a paid add-on. It is **off by default**, so a fresh install is a plain site until you switch it on. The full reference is [COMMERCE.md](https://github.com/operator888/astrobaas/blob/main/COMMERCE.md); payments have their own page, [Payments](Payments).

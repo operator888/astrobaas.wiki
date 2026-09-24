@@ -1,5 +1,3 @@
-# Custom content types
-
 How to define your own collections, such as events, team members, enquiries or job applications, with validated fields, a REST API, an admin entries screen and optional public forms. It is for operators building a site's data model and for developers reading or writing those collections over the API.
 
 A content type becomes available on the next request after you save it. It gets:
